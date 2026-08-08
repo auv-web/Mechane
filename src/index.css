@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+body {
+  background-color: #0B1120;
+  color: #E0E0E0;
+  margin: 0;
+  height: 100vh;
+}
+#root {
+  height: 100%;
+}
+
+/* Theme: Glassmorphism */
+.theme-glass {
+  background-color: #020617; /* slate-950 */
+}
+.theme-glass .bg-\[\#0B1120\] {
+  background-color: transparent !important;
+}
+.theme-glass .bg-\[\#0F172A\] {
+  background-color: transparent !important;
+}
+.theme-glass .bg-\[\#1E293B\] {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+.theme-glass nav,
+.theme-glass aside {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+.theme-glass main {
+  background-color: transparent !important;
+}
+.theme-glass .border-white\/5 {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+.theme-glass .locked-node-glass {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Theme: Night (Deeper blacks and higher contrast) */
+.theme-night {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+.theme-night .bg-\[\#0B1120\] {
+  background-color: #000000 !important;
+}
+.theme-night .bg-\[\#0F172A\] {
+  background-color: #000000 !important;
+}
+.theme-night .bg-\[\#1E293B\] {
+  background-color: #050505 !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
+.theme-night .bg-\[\#121A2F\] {
+  background-color: #060606 !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+.theme-night nav,
+.theme-night aside {
+  background-color: #000000 !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+}
+.theme-night main {
+  background-color: #000000 !important;
+}
+.theme-night .border-white\/5 {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+.theme-night .border-white\/10 {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+.theme-night .border-white\/20 {
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+.theme-night .text-white\/40,
+.theme-night .text-white\/50 {
+  color: rgba(255, 255, 255, 0.65) !important;
+}
+.theme-night .text-white\/70,
+.theme-night .text-white\/80 {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+.theme-night .locked-node-glass {
+  background-color: #080808 !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Theme: Light (Clean, bright, crisp design with high readability) */
+.theme-light {
+  background-color: #f8fafc !important; /* slate-50 */
+  color: #0f172a !important; /* slate-900 */
+}
+.theme-light .bg-\[\#0B1120\] {
+  background-color: #f1f5f9 !important; /* slate-100 */
+}
+.theme-light .bg-\[\#0F172A\] {
+  background-color: #f8fafc !important; /* slate-50 */
+}
+.theme-light .bg-\[\#1E293B\] {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+.theme-light .bg-\[\#121A2F\] {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+.theme-light nav,
+.theme-light aside {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.06) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+.theme-light main {
+  background-color: #f8fafc !important;
+}
+
+/* Scroll backgrounds and inputs in light mode */
+.theme-light .bg-white\/5 {
+  background-color: rgba(15, 23, 42, 0.03) !important;
+  border-color: rgba(15, 23, 42, 0.05) !important;
+}
+.theme-light .hover\:bg-white\/10:hover {
+  background-color: rgba(15, 23, 42, 0.06) !important;
+}
+.theme-light .hover\:bg-white\/20:hover {
+  background-color: rgba(15, 23, 42, 0.1) !important;
+}
+.theme-light .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.05) !important;
+}
+
+/* Border overrides */
+.theme-light .border-white\/5 {
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+.theme-light .border-white\/10 {
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+.theme-light .border-white\/20 {
+  border-color: rgba(15, 23, 42, 0.12) !important;
+}
+
+/* Typography elements */
+.theme-light .text-white {
+  color: #0f172a !important;
+}
+.theme-light .text-white\/95,
+.theme-light .text-white\/90,
+.theme-light .text-white\/80 {
+  color: #1e293b !important;
+}
+.theme-light .text-white\/70,
+.theme-light .text-white\/60,
+.theme-light .text-white\/50 {
+  color: #475569 !important; /* slate-600 */
+}
+.theme-light .text-white\/40,
+.theme-light .text-white\/30,
+.theme-light .text-white\/20 {
+  color: #64748b !important; /* slate-500 */
+}
+
+/* Components and specialized layouts */
+.theme-light .locked-node-glass {
+  background-color: rgba(15, 23, 42, 0.02) !important;
+  border: 1px solid rgba(15, 23, 42, 0.06) !important;
+}
+.theme-light .fixed.inset-0.bg-black\/80 {
+  background-color: rgba(15, 23, 42, 0.8) !important;
+}
+.theme-light .bg-slate-900\/95 {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.theme-light .border-green-500\/30 {
+  border-color: rgba(16, 185, 129, 0.25) !important;
+}
+.theme-light .border-teal-500\/20 {
+  border-color: rgba(20, 184, 166, 0.2) !important;
+}
+
+
+

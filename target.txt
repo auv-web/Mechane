@@ -1,0 +1,6 @@
+
+  const [isPlayingNoise, setIsPlayingNoise] = useState(false);
+  const [showNoiseMenu,
+  Search, setShowNoiseMenu] = useState(false);
+  const [selectedNoiseType, setSelectedNoiseType] = useState<"white" | "pink" | "brown">("pink");
+  const [noiseVolume, setNoiseVolume] = useState(0.15);

@@ -1,0 +1,1988 @@
+
+========== webfetch-1782241096920-4kkrxw.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+MY BLOCKS
+BY SANJAY AND ARVIND SESHAN
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to make custom blocks (My Blocks)
+¢ Learn why a My Block is useful
+¢ Learn to construct a My Block with Inputs and Outputs (Parameters)
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 2
+--- PAGE 3 ---
+WHAT IS A MY BLOCK?
+• A My Block is a combination of
+one or more blocks that you
+create that can be grouped into
+a single block
+The blocks above are an example of a
+• My Blocks are basically your
+My Block with different inputs
+own custom blocks
+• Once a My Block is created, you
+can use it in multiple programs
+• Just like any other block in EV3,
+My Blocks can have both inputs
+and outputs (parameters)
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 3
+--- PAGE 4 ---
+WHEN DO YOU USE A MY BLOCK?
+• Whenever the robot is going to repeat an action inside
+your program
+• When code is repeated in a different program
+• Organize and simplify your code
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 4
+--- PAGE 5 ---
+WHY SHOULD YOU BOTHER?
+Because of My Blocks, your missions will look like this…
+This makes your code easier to read and easier to modify!
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 5
+--- PAGE 6 ---
+WHAT MAKES A USEFUL MY BLOCK
+¢ Note: Making My Blocks with inputs and outputs can make them far more useful.
+However, you need to be careful not to make the My Block too complicated.
+¢ Question: Look at the list of three My Blocks below. Which ones do you think are useful
+to use?
+¢ Turn90degrees (Turns the robot 90 degrees)
+¢ TurnDegrees with an angle and power input
+¢ TurnDegrees with angle, power, coast/brake, etc. inputs
+¢ Answer:
+¢ Turn90degrees may be used often, but you will be forced to make other MyBlocks for other
+angles. This will not be fixable later.
+¢ TurnDegrees with angle and power as inputs is probably the best choice.
+¢ TurnDegrees with angle, power, coast/brake, etc. might be most customizable, but some of the
+inputs might never be used.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 6
+--- PAGE 7 ---
+STEP 1: CREATE A MY BLOCK
+• Go to the My Blocks tab on the left side and select
+“Make a Block.”
+• You are then taken to the Block Making menu.
+• Type in the name for the block
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 7
+--- PAGE 8 ---
+STEP 2: ADD INPUTS AND LABELS
+• Use the buttons below
+the block to add inputs.
+You can add number or
+text inputs, as well as
+Boolean (true/false).
+• Labels can be used to
+indicate what each input
+is when you use the My
+Block in your programs.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 8
+--- PAGE 9 ---
+STEP 3: DEFINING THE MY BLOCK
+¢ Once you click ”Save,” a Define Block
+appears in the canvas.
+¢ The code for the My Block goes under the
+Define Block.
+¢ Add the programming blocks that you want
+in your My Block under the Define Block.
+¢ To use the inputs from the My Block, drag
+the oval inputs from the Define Block to the
+places where you need them as
+demonstrated in the images to the right.
+¢ The code on the right sets up a My Block
+that takes in speed and rotations and moves
+straight with the speed and rotations
+inputted.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 9
+--- PAGE 10 ---
+STEP 4: USING THE MY BLOCK
+¢ In addition, the My Block can now be found in the My
+Blocks tab. To use the My Block in your code, simply drag
+in the block.
+¢ Number/text inputs can be directly typed into. However,
+you can not type in “True” or “False” into a Boolean
+input.
+¢ This can be done by dragging in an operator and setting
+values that result in true or false outputs, depending on
+what you want. Below, 1=1 returns true and 1=0 returns
+false.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 10
+--- PAGE 11 ---
+STEP 5: ADDING OUTPUTS
+1. Define a variable to store the
+value of your output.
+2. Write the data you want to
+input to the variable inside
+the My Block.
+3. Use the variable in your main
+code
+In the code on the right, the My
+Block reads the distance sensor,
+sets it to a variable.
+The value can be used later in the
+program such as print to the
+screen.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 11
+--- PAGE 12 ---
+SHARING MY BLOCKS BETWEEN PROJECTS
+¢ The My Block can only be used inside one project. To use in multiple projects, copy and
+paste the define block and all attached blocks into another project.
+¢ To copy, click on the define block of a My Block and use your computer’s copy keyboard
+shortcut (e.g. Ctrl-C or Cmd-C)
+¢ Switch tabs to your second project and paste this part onto the canvas (e.g., using Ctrl-V
+or Cmd-V)
+¢ However, the My Block may not appear in the My Block section of the Block Palette yet.
+¢ To get it to appear, click on another project and then return this new project.
+¢ The My Block will now appear on the left Block Palette and you can use this My Block as normal
+within this project. Note that editing the My Block in one project will not update the My Block in
+other projects.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 12
+--- PAGE 13 ---
+HOW TO EDIT OR DELETE A MY BLOCK
+• Right Click on a My Block in the
+Programming Canvas and select
+“Edit” to edit the My Block.
+• This will take you back to the My
+Block creation screen where you
+can edit the name, add inputs, or
+delete inputs.
+• To delete, you must first right click
+and press delete on all uses of the
+My Block in your program. Then,
+you can press delete on the
+definition of the My Block.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 13
+--- PAGE 14 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 14
+
+========== webfetch-1782241097240-gnkfmh.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+SQUARING ON LINES
+BY SANJAY AND ARVIND SESHAN
+--- PAGE 2 ---
+LESSON OBJECTIVES
+ Learn how to get your robot to square up (straighten out) when it comes to a line
+ Learn how squaring (also known as aligning on a line) can help the robot navigate
+ Learn how to improve initial code for aligning by repeating a technique
+ Practice creating a useful My Block
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 2
+--- PAGE 3 ---
+REVIEW
+ Move Steering lets you control both motors at the same time
+ What if you want to move or stop one motor at a time?
+ Use the Motor Blocks
+Run Motor For Duration at Speed Block
+Start Motor at Speed Block
+Stop Motor Block
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 3
+--- PAGE 4 ---
+WHY ALIGN/SQUARE ON A LINE?
+ Aligning on a line helps the robot navigate
+ Robots get angled as they travel farther or turn
+(the error accumulates)
+ Aligning on a line can straighten out a robot.
+ Aligning can tell a robot where it is when it has to
+travel far
+8ft
+ Example Goal: Your robot must deliver an object
+only inside a small END area. The distance
+between start and end is 8 feet
+ Do you think your robot can travel 8 feet and
+continue to be straight?
+Start
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 4
+--- PAGE 5 ---
+THREE EASY STEPS TO ALIGN
+ Challenge: Make the robot straighten out
+(align/square up)
+ STEP 1: Start both motors
+ STEP 2: Stop one motor when the sensor on
+the corresponding side sees the line
+ STEP 3: Stop moving the second motor
+when the sensor on that side sees the line
+ Hints: Use a Motor Block, Separate Events
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 5
+--- PAGE 6 ---
+NOTES ON THE SOLUTION
+ Our solution uses 2 Color Sensors (connected in ports E and F).
+ Our solution assumes that the color sensor on port E is next to the wheel on motor
+port A and color sensor on port F is next to the wheel on motor port B.
+ You should adjust the ports as needed
+ Your color sensors should NOT be placed right next to each other
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 6
+--- PAGE 7 ---
+BASIC SOLUTION: MOVE UNTIL LINE
+Initiates a second event when
+“message1” is broadcasted
+Starts motors
+Wait for color sensor
+to detect black
+Stop motor
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 7
+--- PAGE 8 ---
+A NOTE ABOUT EVENTS
+ When you have two or more events you do not know when each event will finish.
+ If you wanted to move after the align finishes you might try to add a move block at the
+end of one of the events.
+ Note: This will not work because the code will play your move block without waiting for the
+other event to finish.
+ Solution: You need to synchronize your events. To learn more about synchronization and
+solutions go to the primelessons.org Lesson called Introduction to Events.
+ The problem of synchronization can be solved by using Wait Until Blocks and Variables.
+The second event will set a variable to a specific value at its end and the first event will
+wait for that value to be set.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 8
+--- PAGE 9 ---
+IMPROVING YOUR CODE
+ What do you notice about the solution we just presented?
+ The robot is not always perfectly straight (aligned) at the end of it.
+ Both color sensors are on the line, but the robot stops at an angle if you started at a sharp angle
+ Challenge Continued: Think about how you can improve this code so that the robot ends
+straighter
+ Solution: repeat the align except look for white this time
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 9
+--- PAGE 10 ---
+CREDITS
+ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike4.0 International License.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/30/2020) 10
+
+========== webfetch-1782241150977-org3l2.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+PROPORTIONAL LINE FOLLOWER
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn to create a proportional line follower
+¢ Learn how to calculate error and correction
+¢ Learn how to use variables and math blocks
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 2
+--- PAGE 3 ---
+HOW FAR IS THE ROBOT FROM THE LINE?
+¢ Reflected light sensor readings show how “dark” the measured area is on average
+¢ Calibrated readings should range from 100 (on just white) to 0 (on just black)
+Light Sensor Measured Area:
+Reading = 100
+Reading = 75
+Reading = 50
+Reading = 25
+Reading = 0
+Line
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 3
+--- PAGE 4 ---
+LINE FOLLOWING
+¢ Computing an error à how far is the robot from a target
+¢ Robots follow the edge of line à target should be a sensor reading of 50
+¢ Error should indicate how far the sensor’s value is from a reading of 50
+¢ Making a correction à make the robot take an action that is proportional to the error.
+You must multiply the error by a scaling factor to determine the correction.
+¢ To follow a line a robot must turn towards the edge of the line
+¢ The robot must turn more sharply if it is far from a line
+¢ How do you do this: You must adjust steering input on a move block
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 4
+--- PAGE 5 ---
+HOW DO YOU MAKE A PROPORTIONAL LINE FOLLOWER?
+Pseudocode:
+1. Compute the error = Distance from line = (Light sensor reading - Target Reading)
+2. Scale the error to determine a correction amount. Adjust your scaling factor to
+make you robot follow the line more smoothly.
+3. Use the Correction value (computed in Step 2) to adjust the robot’s turn towards
+the line.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 5
+--- PAGE 6 ---
+CHALLENGE
+Compute Error
+Distance from line =
+(Light sensor reading - Target Reading)
+Compute Correction
+Scale the error to determine a correction amount.
+Use this to adjust steering input on move block.
+Apply Correction
+Use the correction to control the steering of the
+robot
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 6
+--- PAGE 7 ---
+PROPORTIONAL LINE FOLLOWER
+Part 1: Compute the Error
+Our goal is to stay at the edge of
+the line (light sensor = 50)
+Part 2: Apply the correction
+The error in part 1 is multiplied
+by a Constant of Proportionality
+(0.5). This will be different for each
+robot/application. See slide 8 to
+learn how to tune this number.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 7
+--- PAGE 8 ---
+KEY STEP: TUNING THE CONSTANT
+¢ Note, the 0.5 constant in the previous slide is specific to our robot – you
+need to tune this value for yourself
+¢ This constant is called the Proportional Constant, or Constant of
+Proportionality
+¢ The most common way to tune your constant is trial and error.
+¢ This can take time. Here are some tips:
+¢ Start with your constant as1.0 adjust by ±0.5 initially
+¢ Adjust to a point where the controller is pretty smooth
+¢ Adjust ±0.1 for fine tuning
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 8
+--- PAGE 9 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for SPIKE Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 9
+
+========== webfetch-1782241153457-y7kyf8.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+GYRO MOVE STRAIGHT
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn to apply proportional control to get your robot to move straight
+¢ Learn to apply proportional control to the Gyro sensor move at a particular angle
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 2
+--- PAGE 3 ---
+TIPS FOR SUCCESS
+¢ You must go through the Proportional Line Follower Lesson before you complete
+this lesson
+¢ You must also complete the Turning With Gyro Lesson
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 3
+--- PAGE 4 ---
+WHAT IS GYRO MOVE STRAIGHT?
+¢ Imagine that you want to drive for 200
+cm straight
+¢ As you travel, your robot gets bumped by
+something
+¢ A gyro move straight program helps the
+robot correct itself back to straight, but
+offset by how much it was bumped
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 4
+--- PAGE 5 ---
+HOW IT WORKS
+• A proportional line follower and a gyro move straight code share similar
+properties
+• To write a gyro move straight program, you must first think about what
+the error is and what the correction needs to be
+Application Objective Error Correction
+Gyro Make the robot How far you are from Turn sharper based
+Straight at a constant that heading/angle on how far you are
+heading/angle from that angle
+Line Stay on the edge How far are our light Turn sharper based
+Follower of the line readings from those at on distance from line
+line edge
+(current_light –
+target_light)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 5
+--- PAGE 6 ---
+PSEUDOCODE
+¢ Set Movement Motors and Speed
+¢ Reset your yaw value to 0
+¢ In a loop, compute the error and apply the correction
+¢ Part 1: Compute Error (How far from target angle)
+¢ To move straight à Target yaw angle=0 (Note: Assuming a horizontal hub placement, we must look at the
+yaw direction for the angle offset. This may be different for your setup)
+¢ Distance from target angle is just current yaw reading
+¢ Part 2: Compute a Correction that is proportional to the error
+¢ Multiply the Error from Part 1 by a constant (that you must experiment and discover for your robot)
+¢ Plug the value from Part 2 into a move steering block to adjust the steering proportionally
+¢ Exit loop as required by changing loop block
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 6
+--- PAGE 7 ---
+SOLUTION: GYRO MOVE STRAIGHT
+Reset the yaw angle to set the direction
+the the robot is trying to stay at.
+Calculate the yaw error and correction
+Start moving and adjust the steering
+based on how far off the robot is from
+its target
+Loop so that the robot keeps updating
+its correction
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 7
+--- PAGE 8 ---
+DISCUSSION GUIDE
+1. Compare the proportional line follower code with the proportional move straight
+code. What similarities and differences do you see?
+Ans. The code is almost the same. The one difference is how the error is calculated.
+The error is calculated using the gyro sensor. The correction is identical.
+2. What if you wanted to travel at a particular angle (not just straight)? How would the
+code look different?
+Ans. In Part 1 of the solution code, there is no subtraction block because we were just
+subtracting “0” since our target heading is moving straight. You would have to subtract your
+current angle from the target angle if you wanted to move at some other angle.
+Target angle = 5 degrees
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 8
+--- PAGE 9 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 9
+
+========== webfetch-1782241154415-k3iro8.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+PID LINE FOLLOWER
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn the limitations of proportional control
+¢ Learn what PID means
+¢ Learn how to program PID and how to tune
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 2
+--- PAGE 3 ---
+WHEN DOES PROPORTIONAL CONTROL HAVE TROUBLE?
+Note: the following few slides are animated. Use PowerPoint presentation mode to view them
+What would a What would
+human do? proportional control do?
+On line à go straight On line à go straight
+On white à turn left On white à turn left
+Moving across line à turn right Moving across line à go
+straight!
+On white à turn left
+On white à turn left
+Getting further from line à turn
+even more! Getting further from line à
+turn left the same amount!
+LIGHT READING = 5100%0%
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 3
+--- PAGE 4 ---
+HOW CAN WE FIX PROPORTIONAL CONTROL?
+What would a What would proportional
+human do? control do?
+Turning left/on line à turn right
+Turning left/on line à go
+straight!
+Getting further from line à
+turn even more!
+Getting further from line
+à turn left the same
+amount!
+1. Predict what the next 2. Has past steering fixes
+sensor reading will be helped reduce error?
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 4
+--- PAGE 5 ---
+LESSON OBJECTIVES
+1. Predict what the next sensor 2. Have past steering fixes helped
+reading will be? reduce error?
+• If readings are: 75, 65, 55 à • When the correction is working well,
+what do you think the next what does error readings look like?
+reading will be?
+• +5, -6, +4 -3…. i.e. bouncing around 0
+• What if the readings were 57,
+• When steering is not working, what
+56, 55…
+does error look like?
+• What information did you use
+• +5, +5, +6, +5… i.e. always on one side
+to guess?
+of 0
+• Derivative è the rate at
+• How can we detect this easily?
+which a value is changing
+• Hint: look at the sum of all past errors
+• What is an ideal value for this sum?
+What does it mean if the sum is large?
+• Integral è the “sum” of values
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 5
+--- PAGE 6 ---
+WHAT IS PID?
+¢ Proportional [Error] à How bad is the situation now?
+¢ Integral à Have my past fixes helped fix things?
+¢ Derivative à How is the situation changing?
+¢ PID control à combine the error, integral and derivative values to decide how to steer
+the robot
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 6
+--- PAGE 7 ---
+ERROR
+¢ Solid line represents what you have seen, dotted line is the future
+¢ At time 20, you see light reading = 40 and error = -10 (red X)
+Light Intensity Error
+80 80
+Subtract
+60 60
+target (50)
+40 40
+20 20
+0 0
+-20 -20
+0 10 20 30 40 50 0 10 20 30 40 50
+Time (sec) Time (sec)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 7
+--- PAGE 8 ---
+INTEGRAL
+50
+¢ Looks at past history of line
+follower
+0
+¢ Sum of past error
+0 10 20
+-50
+¢ Like area under the curve in graph
+(integral)
+¢ Green = positive area
+¢ Red = negative area
+rorrE
+Time (sec)
+200
+100
+0
+0 10 20
+largetnI
+Time (sec)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 8
+--- PAGE 9 ---
+DERIVATIVE
+¢ How quickly is position changing? 15
+¢ Predicts where the robot will be in the 5
+immediate future
+-5 10 20 30
+¢ Same as how fast is error changing
+-15
+¢ Can be measured using tangent line to
+measurements à derivative
+¢ Approximated using two nearby points
+on graph
+rorrE
+Tangent line
+Time (sec)
+10
+5
+0
+10 20 30
+-5
+evitavireD
+Time (sec)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 9
+--- PAGE 10 ---
+PSEUDOCODE
+1. Take a new light sensor reading
+2. Compute the “error”
+3. Scale error to determine contribution to steering update (proportional control)
+4. Use error to update integral (sum of all past errors)
+5. Scale integral to determine contribution to steering update (integral control)
+6. Use error to update derivative (difference from last error)
+7. Scale derivative to determine contribution to steering update (derivative control)
+8. Combine P, I, and D feedback and steer robot
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 10
+--- PAGE 11 ---
+CODE - PROPORTIONAL
+¢ This is the same as the proportional control code
+Error = distance from line = reading - target
+Correction (P_fix) = Error scaled by proportional constant (K ) = 0.5
+p
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 11
+--- PAGE 12 ---
+CODE - INTEGRAL
+¢ This section calculates the integral. It adds the current error to a variable that has
+the sum of all the previous errors.
+¢ The scaling constant is usually small since Integral can be large
+Integral = sum of all past errors = last integral + newest error
+Correction (I_fix) = Integral scaled by proportional constant (K) = 0.001
+i
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 12
+--- PAGE 13 ---
+CODE - DERIVATIVE
+¢ This section of code calculates the derivative. It subtracts the current
+error from the past error to find the change in error.
+Derivative = rate of change of error = current error – last error
+Correction (D_fix) = Derivative scaled by proportional constant (K ) = 1.0
+d
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 13
+--- PAGE 14 ---
+PUTTING IT ALL TOGETHER
+¢ Each of the components have already been scaled. At this point we can simply add
+them together.
+¢ Add the three fixes for P, I, and D together. This will compute the final correction
+Apply the correction the the steering of a move steering block
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 14
+--- PAGE 15 ---
+FULL CODE
+¢ This is what you get if you
+put all these parts
+together.
+¢ We hope you now
+understand how PID
+works a bit better.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 15
+--- PAGE 16 ---
+FULL CODE
+Set up the variables for the last error
+and integral before the loop and
+initialize to 0 because they are read
+before being written. Additionally, set
+the movement motors and speed.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 16
+--- PAGE 17 ---
+KEY STEP: TUNING THE PID CONSTANTS
+¢ The most common way to tune your PID constants is trial and error.
+¢ This can take time. Here are some tips:
+¢ Disable everything but the proportional part (set the other constants to zero). Adjust just
+the proportional constant until robot follows the line well.
+¢ Then, enable the integral and adjust until it provides good performance on a range of lines.
+¢ Finally, enable the derivative and adjust until you are satisfied with the line following.
+¢ When enabling each segment, here are some good numbers to start with for the constants:
+¢ P: 1.0 adjust by ±0.5 initially and ±0.1 for fine tuning
+¢ I: 0.05 adjust by ±0.01 initially and ±0.005 for fine tuning
+¢ D: 1.0 adjust by ±0.5 initially and ±0.1 for fine tuning
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 17
+--- PAGE 18 ---
+EVALUATING LINE FOLLOWERS
+Proportional PID
+¢ Uses the “P” in PID ¢ It is better than proportional control
+on a very curved line, as the robot
+¢ Makes proportional turns
+adapts to the curviness
+¢ Works well on both straight and
+¢ However, for FIRST LEGO League,
+curved lines
+which mostly has straight lines,
+¢ Good for intermediate to advanced proportional control can be
+teams à need to know math blocks sufficient
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 18
+--- PAGE 19 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/9/2023) 19
+
+========== webfetch-1782241156439-avntl8.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+TURNING WITH THE GYRO
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to turn using the built-in gyro sensor
+¢ Learn how to use the Wait Until Block with sensors
+¢ Note: Although images in this lessons may show a SPIKE Prime, the code blocks are the
+same for Robot Inventor
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 2
+--- PAGE 3 ---
+BLOCKS YOU NEED IN THIS LESSON
+¢ Reporter blocks (Float/String) – numbers
+and text can be placed inside oval slots. They
+can read sensor values or the retrieve the
+value stored in a variable.
+¢ Boolean Blocks – carry a true or false value
+and can be placed inside hexagonal slots
+such as the Wait Block on the right
+¢ Wait Until Block – Like the Wait for
+Seconds block, this block makes the
+program pause execution for some time. In
+this case, the program waits until the
+condition in the Boolean block is true
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 3
+--- PAGE 4 ---
+ROBOT ORIENTATION: YAW, PITCH AND ROLL
+Yaw is turning the Hub to Pitch is turning the
+Just like x, y and z coordinates are
+right or left Hub up and down
+used to describe a robot’s position,
+yaw, pitch and roll are terms used
+to describe a robot’s orientation.
+Yaw is rotation around the z-axis.
+Pitch is rotation around y-axis.
+Roll is rotation around the x-axis.
+The built-in Gyro Sensor can
+measure the robot’s orientation
+Roll is turning the
+Hub to side-to-side
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 4
+--- PAGE 5 ---
+USING THE GYRO SENSOR TO TURN
+¢ The gyro sensor can be programmed to measure
+the hub’s yaw, pitch and roll
+¢ These values can be used to sense if the robot has
+turned around x, y, or z axes
+¢ In this lesson, we will focus on yaw which can be
+used to determine if a robot has turned left or right
+¢ For pitch and roll, the robot uses gravity to
+determine what is a zero reading. Flat on the ground
+is 0 pitch and 0 roll.
+¢ For yaw, the robot doesn’t have a compass to tell it
+what is north or south. Therefore, you need to tell
+the robot what it should consider zero. This is done
+with the “set yaw angle to 0” block.
+¢ Note that clockwise is positive in yaw measurement
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 5
+--- PAGE 6 ---
+CHALLENGE I
+¢ Write a program that turns 90 degrees to the
+right
+¢ Basic Steps:
+¢ Make your robot start slowly turning right using the
+Start Moving With Steering block
+¢ Use low speeds here to improve keep the turn accurate
+¢ reset the gyro sensor angle to 0
+¢ Wait until the gyro yaw angle has reached the
+degrees you want
+¢ Stop moving
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 6
+--- PAGE 7 ---
+BUG IN SPIKE 3
+¢ The set yaw angle to 0 block takes a small amount of time to
+perform, but moves on to the next block before its is completed
+¢ The problem is that the code reaches the check for if the yaw
+angle >90 before the yaw angle is reset, meaning that if the yaw
+angle read >90 before the reset, the robot will not perform the
+turn
+¢ To fix this, you will have to add a wait block after the gyro reset
+block and before the turn. There are two ways you can do this
+¢ Wait until the yaw angle reads close to 0
+¢ Wait for a small amount of time (around 0.05 seconds seems to
+work)
+¢ Note that some solutions provided in this lesson and other lessons
+involving turns/the gyro sensor may not contain this wait block
+¢ The code will function as intended in a standalone program since
+the gyro is reset at the beginning of all programs automatically, but
+may need the addition of one of these methods for your use until
+an update fixing this bug is released
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 7
+--- PAGE 8 ---
+CHALLENGE 1 SOLUTION
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 8
+--- PAGE 9 ---
+TURNING RIGHT VS. TURNING LEFT
+¢ To change the direction of the turn, you have to:
+1. Change which wheel should turn
+2. The final angle should be -90 degrees instead of 90 degrees
+3. The comparison should be “<“ instead of “>” since the angle is decreasing instead of increasing
+Right Turn Left Turn
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023)
+9
+--- PAGE 10 ---
+THERE ARE TWO TYPES OF TURNS YOU CAN DO
+180 Degree Pivot Turn Notice where the robot
+ends in both pictures after a
+A
+End Position
+180 degree turn.
+Motor
+A Moves
+In the Spin Turn, the robot
+E
+E
+moves a lot less and that
+Start Position makes Spin Turns are great
+for tight positions. Spin
+A
+turns tend to be a bit faster
+but also a little less
+180 Degree Spin Turn
+accurate.
+Start Position End Position
+So when you need to make
+A E
+turns, you should decide
+Motors
+which turn is best for you!
+A and E
+Move
+E A
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 10
+--- PAGE 11 ---
+HOW TO MAKE PIVOT AND SPIN TURNS
+Move Steering
+Change
+Block steering
+values here
+Move Tank Values
+right: 50 left: -50 right: 100 left: -100
+A A A A
+E E E E
+Pivot Turn Right Pivot Turn Left Spin Turn Right Spin Turn Left
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 11
+--- PAGE 12 ---
+TURNING CHALLENGES
+Challenge 2
+Challenge 1
+• Your robot is a baseball player who • Your robot baseball player must run
+has to run to all the bases and go
+to second base, turn around and come
+back to home plate.
+back to first.
+• Can you program your robot to
+• Go straight. Turn 180 degrees and
+move forward and then turn left?
+return to the same spot.
+• Use a square box or tape
+A
+Start and
+E End
+position First
+Base
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 12
+A E
+Second
+Base
+--- PAGE 13 ---
+CHALLENGE SOLUTIONS
+Challenge 1 Challenge 2
+You probably used a spin turn because it
+You probably used a combination of
+is better for tighter turns and gets you
+move steering to go straight and do
+closer to the starting point!
+pivot turns to go around the box.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 13
+--- PAGE 14 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 7/26/2023) 14
+
+========== webfetch-1782241213614-fn435z.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+MY BLOCKS
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to make custom blocks (My Blocks)
+¢ Learn why a My Block is useful
+¢ Learn to construct a My Block with Inputs and Outputs (Parameters)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 2
+--- PAGE 3 ---
+WHAT IS A MY BLOCK?
+• A My Block is a combination of
+one or more blocks that you
+create that can be grouped into
+a single block
+The blocks above are an example of a
+• My Blocks are basically your
+My Block with different inputs
+own custom blocks
+• Once a My Block is created, you
+can use it in multiple programs
+• Just like any other block in EV3,
+My Blocks can have both inputs
+and outputs (parameters)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 3
+--- PAGE 4 ---
+WHEN DO YOU USE A MY BLOCK?
+• Whenever the robot is going to repeat an action inside
+your program
+• When code is repeated in a different program
+• Organize and simplify your code
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 4
+--- PAGE 5 ---
+WHY SHOULD YOU BOTHER?
+Because of My Blocks, your missions will look like this…
+This makes your code easier to read and easier to modify!
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 5
+--- PAGE 6 ---
+WHAT MAKES A USEFUL MY BLOCK
+¢ Note: Making My Blocks with inputs and outputs can make them far more useful.
+However, you need to be careful not to make the My Block too complicated.
+¢ Question: Look at the list of three My Blocks below. Which ones do you think are useful
+to use?
+¢ Turn90degrees (Turns the robot 90 degrees)
+¢ TurnDegrees with an angle and power input
+¢ TurnDegrees with angle, power, coast/brake, etc. inputs
+¢ Answer:
+¢ Turn90degrees may be used often, but you will be forced to make other MyBlocks for other
+angles. This will not be fixable later.
+¢ TurnDegrees with angle and power as inputs is probably the best choice.
+¢ TurnDegrees with angle, power, coast/brake, etc. might be the most customizable, but some of
+the inputs might never be used.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 6
+--- PAGE 7 ---
+STEP 1: CREATE A MY BLOCK
+• Go to the My Blocks tab on the left side and select
+“Make a Block.”
+• You are then taken to the Block Making menu.
+• Type in the name for the block
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 7
+--- PAGE 8 ---
+STEP 2: ADD INPUTS AND LABELS
+• Use the buttons below
+the block to add inputs.
+You can add number or
+text inputs, as well as
+Boolean (true/false).
+• Labels can be used to
+indicate what each input
+is when you use the My
+Block in your programs.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 8
+--- PAGE 9 ---
+STEP 3: DEFINING THE MY BLOCK
+¢ Once you click ”Save,” a Define Block
+appears in the canvas.
+¢ The code for the My Block goes under the
+Define Block.
+¢ Add the programming blocks that you want
+in your My Block under the Define Block.
+¢ To use the inputs from the My Block, drag
+the oval inputs from the Define Block to the
+places where you need them as
+demonstrated in the images to the right.
+¢ The code on the right sets up a My Block
+that takes in speed and rotations and moves
+straight with the speed and rotations
+inputted.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 9
+--- PAGE 10 ---
+STEP 4: USING THE MY BLOCK
+¢ In addition, the My Block can now be found in the My
+Blocks tab. To use the My Block in your code, simply drag
+in the block.
+¢ Number/text inputs can be directly typed into. However,
+you can not type in “True” or “False” into a Boolean
+input.
+¢ This can be done by dragging in an operator and setting
+values that result in true or false outputs, depending on
+what you want. Below, 1=1 returns true and 1=0 returns
+false.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 10
+--- PAGE 11 ---
+STEP 5: ADDING OUTPUTS
+1. Define a variable to store the
+value of your output.
+2. Write the data you want to
+input to the variable inside
+the My Block.
+3. Use the variable in your main
+code
+In the code on the right, the My
+Block reads the distance sensor,
+sets it to a variable.
+The value can be used later in the
+program such as print to the
+screen.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 11
+--- PAGE 12 ---
+SHARING MY BLOCKS BETWEEN PROJECTS
+¢ The My Block can only be used inside one project. To use in multiple projects, copy and
+paste the define block and all attached blocks into another project.
+¢ To copy, click on the define block of a My Block and use your computer’s copy keyboard
+shortcut (e.g. Ctrl-C or Cmd-C)
+¢ Switch tabs to your second project and paste this part onto the canvas (e.g., using Ctrl-V
+or Cmd-V)
+¢ However, the My Block may not appear in the My Block section of the Block Palette yet.
+¢ To get it to appear, click on another project and then return this new project.
+¢ The My Block will now appear on the left Block Palette and you can use this My Block as normal
+within this project. Note that editing the My Block in one project will not update the My Block in
+other projects.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 12
+--- PAGE 13 ---
+HOW TO EDIT OR DELETE A MY BLOCK
+• Right Click on a My Block in the
+Programming Canvas and select
+“Edit” to edit the My Block.
+• This will take you back to the My
+Block creation screen where you
+can edit the name, add inputs, or
+delete inputs.
+• To delete, you must first right click
+and press delete on all uses of the
+My Block in your program. Then,
+you can press delete on the
+definition of the My Block.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 13
+--- PAGE 14 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 14
+
+========== webfetch-1782241213638-uers7w.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+RELIABILITY TECHNIQUES
+BY SANJAY AND ARVIND SESHAN
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to make your robot more reliable
+¢ Learn about common problems you might face
+¢ Learn some possible solutions
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 2
+--- PAGE 3 ---
+WHY DISCUSS RELIABILITY?
+¢ While working on the Challenges lesson, you might have experienced frustration because
+the robot did not behave the same way or move as expected.
+¢ These types of frustrations are common in competitions such as FIRST LEGO League as
+well.
+¢ This lesson introduces the reliability issues faced by FIRST LEGO League teams. Many
+concepts are applicable to non-competition situations, but the terminology in the lesson
+and the main focus is for competition robots.
+Visit FLLTutorials.com for a series of lessons on being more reliable in FIRST LEGO League.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 3
+--- PAGE 4 ---
+SOURCES OF PROBLEMS
+Problem Impact
+Starting alignment varies from launch to Each launch is different and missions
+launch sometimes do not work.
+Robots do not travel straight for long or It is hard to predict the robot location
+turn exactly the same amount exactly.
+Errors accumulate as you travel Long missions tend to fail. It is hard to do
+missions far from Launch/Home
+Battery levels impact motor performance Tweaks that work today fail tomorrow
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 4
+--- PAGE 5 ---
+STARTING POINTS IN LAUNCH ARE CRITICAL
+¢ In FIRST LEGO League, teams need to figure out where to
+start in the launch area
+¢ Jigs: a LEGO ruler/wall that your robot can align against them
+in base (the red triangle is an example of a jig)
+¢ Same start each time: pick one spot and start there no
+matter what the mission for easy starts
+¢ Grid/Radial Lines: Use the grid lines to pick a starting spot
+for each run
+¢ Words: Launch has a FIRST LEGO League logo. You can use
+letters in the logo or the border for the image to line up
+¢ Even better…try to find a way to align the robot using
+other techniques (see slide 6)
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 5
+gij
+a
+esU
+Use grid
+lines or
+logo
+border
+--- PAGE 6 ---
+ERRORS ACCUMULATE OVER TIME
+¢ By the time you get to the far side of the table, you are no longer in the right position
+¢ Solution: Repeat alignment techniques multiple times in a run for better reliability (see
+slide 7)
+A
+Mission
+Model 1
+E
+A
+Mission
+Model 2
+E
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 6
+--- PAGE 7 ---
+WHERE ARE YOU ON THE COMPETITION TABLE?
+¢ These are common alignment strategies used:
+¢ Align on walls – deliberately back into a wall to
+straighten out
+Back into
+¢ Square/Align on lines –If you are moving angled, you
+walls
+can straighten out whenever you see a line using two
+color sensors
+A
+¢ Move until a line – travel until you find a line so you E
+know where you are on the mat
+Square on a
+line
+¢ Align on a mission model – Mission models that are
+stuck down with dual-lock can be used to align against
+Align on a
+mission
+model
+Mission
+Model
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 7
+A
+E
+E
+A
+--- PAGE 8 ---
+OTHER FACTORS IN RELIABILITY
+¢ Battery life
+¢ If you program your robot when the battery life is low, it won’t run the same when fully charged
+¢ Motors behave differently with low battery
+¢ But using sensors makes you not as dependent on battery
+¢ LEGO pieces come apart over time:
+¢ Squeeze in LEGO pieces in key areas before a run – the pegs get loose which means the sensors
+may not be in the same place as a previous run
+¢ Push wires in for sensors and motors. They come out!
+¢ Motors and sensors don’t always match:
+¢ Some teams test motors, sensors and wheels to make sure that they match
+¢ You will never get a perfect match so we recommend use other techniques and accept that they
+will be different
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 8
+--- PAGE 9 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/14/2020) 9
+
+========== webfetch-1782241213925-sezpat.pdf ==========
+--- PAGE 1 ---
+PRIME LESSONS
+By the Makers of EV3Lessons
+MOVING STRAIGHT
+SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to make your robot go forward and backwards
+¢ Learn how to use the Move blocks
+¢ Note: Although images in this lessons may show a SPIKE Prime, the code blocks are the
+same for Robot Inventor
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 2
+--- PAGE 3 ---
+MOVE FOR DURATION
+Set in Configuration
+Duration/Distance
+To use this block you
+will set the speed, stop
+mode, motor ports,
+wheel size (see
+Configuring Robot
+Movement Lesson)
+Direction
+Mode of operation
+¢ Simplest move block – just gives control over direction and distance
+¢ Other move blocks give control over speed and steering
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 3
+--- PAGE 4 ---
+MOVE WITH STEERING FOR DURATION
+Duration/Distance Set in Configuration
+To use this block you
+will set the speed, stop
+mode, motor ports,
+wheel size (see
+Configuring Robot
+Movement Lesson)
+Mode of
+operation
+Steering
+¢ This block allows you to control the move distance and turning of the robot.
+¢ This block gives control over steering by giving different amounts of power to the left
+and right wheels. “straight: 0” steering give equal power to both wheels, which makes the
+robot move straight. right:100 and left:-100 give full power to both wheels but turn
+them in opposite directions, which makes the robot spin right or spin left.
+¢ Note that the non-linear steering in SPIKE 2 has now been fixed in SPIKE 3. See this
+video for more details.
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 4
+--- PAGE 5 ---
+NEGATIVE VALUES
+¢ You can enter negative values for power or distance
+¢ This will make the robot move backwards
+¢ If you negate two values (e.g. power and distance, or distance and backwards direction),
+the robot will move forward.
+Negative Power =
+Backwards Negative Power Positive Power
+A
+= Backwards = Forward
+E
+Positive Power
+= Forward
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 5
+--- PAGE 6 ---
+CHALLENGE 1: MOVE 10 CM
+¢ Move the robot 10 centimeters forward
+¢ Basic steps:
+¢ Configure your robot
+¢ Use a Movement Block (Move Tank or Move For Duration block) and move forward for 10cm
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 6
+--- PAGE 7 ---
+CHALLENGE 1 SOLUTION
+¢ Configure your robot
+¢ If you are using the smaller SPIKE
+Prime wheels on Droid Bot IV, set the
+one rotation to 17.5cm (image on the
+right)
+¢ If you are using the larger SPIKE Prime
+wheels on ADB, remember to set one
+rotation to 27.6cm
+¢ Move forward for 10 cm. The same cm
+mode is available in other move blocks.
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 7
+--- PAGE 8 ---
+CHALLENGE II: MOVE FORWARD AND BACK
+¢ Move your robot forward from the start
+FINISH
+line to the finish line (1) and back to the
+start (2)
+¢ Basic steps:
+¢ Configure your robot
+¢ Use a Movement Block and move forward
+for the desired amount (40cm)
+1 40CM 2
+¢ Use the same Movement Block to move
+backwards (40cm)
+START
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 8
+--- PAGE 9 ---
+CHALLENGE II SOLUTION
+¢ Configure your robot
+¢ If you are using the smaller SPIKE Prime
+wheels on Droid Bot IV, set the one
+rotation to 17.5cm (image on the right)
+¢ If you are using the larger SPIKE Prime
+wheels on ADB, you will set one rotation
+to 27.6cm
+¢ Robot moves forward 40cm and
+backwards 40cm
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 9
+--- PAGE 10 ---
+START MOVING AND STOP MOVING BLOCKS
+• There are 4 more move blocks in the
+Movement palette.
+• The Start moving blocks will turn on your
+drive motors at the given speed (and
+steering if given).
+• These blocks have no duration/distance.
+After turning the motor on, the program
+instantly moves to the next block
+• The motor will continue running until
+stopped or controlled by another block
+• Stop moving will halt your drive motors no
+matter what action they are running.
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 10
+--- PAGE 11 ---
+START MOVING AT SPEED (“MOVE TANK”)
+Set in Configuration
+To use this block you
+will set the motor ports
+(see Configuring Robot
+Left and Right
+Movement Lesson)
+Wheel Speeds
+¢ In this block you control the two motor speeds independently. This is often called tank
+controls.
+¢ This Block must be added to your Block Palette using Extensions. It is in the More
+Movement Palette.
+In our lessons, we will use either tank controls (slide 6) or forward/backward (slide 3)
+since the power given to each wheel is more explicit.
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 11
+--- PAGE 12 ---
+WAIT BLOCKS AND CHALLENGE III
+¢ Since Start and Stop Moving blocks execute instantly, they need to be used with other
+blocks to be made useful. One common way they are used is with Wait Blocks. Wait
+Blocks hold up the program execution until some event occurs. The lessons on sensors
+cover Wait Blocks in more detail.
+¢ For now, we will use the Wait for Seconds block
+¢ This block takes the entered number of seconds to run
+Challenge III:
+Use Start Moving, Stop Moving and Wait blocks to make the
+robot move forward for 3 seconds
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 12
+--- PAGE 13 ---
+CHALLENGE III: MOVING FOR 3 SECONDS
+¢ Can you Move 3 Seconds using just the Start Moving and Wait blocks?
+¢ The Start Moving block starts the
+robot moving
+¢ After turning on the motors, the
+program begins running the Wait
+block. This takes 3 seconds to run.
+¢ The Stop Moving block makes the
+robot stop
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 13
+--- PAGE 14 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for SPIKE Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 SPIKE Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 14
+
+========== webfetch-1782241219585-ii3z7a.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+INTRODUCTION TO COLOR SENSOR
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to use the Color Sensor
+¢ Learn how to use the Wait Until Block
+¢ Note: Although images in this lessons may show a SPIKE Prime, the code blocks are the
+same for Robot Inventor
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 2
+--- PAGE 3 ---
+WHAT IS A COLOR SENSOR?
+¢ In the software, the sensor can detect
+Detectable Colors
+color or reflectivity
+Black (0)
+Violet (1)
+¢ Unlike the EV3, reflectivity is with white
+Blue (3)
+light, not a red light.
+Light Blue (4)
+Green (5)
+¢ The sensor can detect 8 colors and no
+Yellow (7)
+color (what those colors are vary Red (9)
+between SPIKE Prime and Robot White (10)
+No Color (-1)
+Inventor)
+¢ Optimal reading distance according to the
+Detectable Colors
+specs: 16 mm (depending on object size,
+Black (0)
+color, and surface) Violet (1)
+Blue (3)
+Teal (4)
+Green (5)
+¢ Note: In Robot Inventor, the light blue
+Yellow (7)
+color is replaced with teal Red (9)
+White (10)
+No Color (-1)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 3
+--- PAGE 4 ---
+NOTE: ADB AND SENSING COLOR
+¢ The color sensor on ADB (Advanced Driving Base
+in SPIKE Prime) is mounted at about 8mm off the
+ground, but the optimal distance for mounting the
+sensor according to the specs is 16mm.
+¢ When using this robot design, Black does not
+read correctly in Color Mode using electrical
+tape lines or a FIRST LEGO League challenge
+mat.
+¢ See the next slide for modifications. The build
+16mm
+instructions are also provided as a separate
+2M (2 LEGO Modules)
+file on our site.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 4
+--- PAGE 5 ---
+MODIFICATIONS TO ADB
+¢ Build instructions for modifying the front bumper of ADB so that the color sensors are
+raised one LEGO module up are included on this website
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 5
+--- PAGE 6 ---
+HOW DO YOU PROGRAM WITH A COLOR SENSOR?
+¢ The two modes you can program the color sensor in: Color Mode and Reflected light
+mode
+¢ We will use color mode in this lesson
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 6
+--- PAGE 7 ---
+CHALLENGE 1
+¢ Program your robot to move forward until the color sensor sees black
+¢ You will need to use the Wait For block and the Boolean block of the color sensor
+¢ Basic steps:
+¢ Set the movement motors for your robot (A and E for Droid Bot IV and ADB robot)
+¢ Set the movement speed for your robot
+¢ Start moving forward
+¢ Use the wait until block to detect when the color sensor sees black
+¢ Stop moving
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 7
+--- PAGE 8 ---
+CHALLENGE 1: SOLUTION
+In previous lessons, you learnt how to configure your robot. The first set of blocks sets
+the movement motors and speed. (See Configuring Your Robot Lesson)
+Note: 50% is the default speed so
+the set movement speed block can be
+omitted in this case. It is provided so
+you can adjust the speed as needed.
+Configure robot
+Start moving
+Wait until the color sensor sees black
+Stop moving
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 8
+--- PAGE 9 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 9
+
+========== webfetch-1782241225829-d7zx5d.pdf ==========
+--- PAGE 1 ---
+PRIME LESSONS
+By the Makers of EV3Lessons
+MOVING OBJECTS & STALL
+DETECTION
+SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 2 software – Stall Detection Blocks are not available in SPIKE 3
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to move non-drive motors
+¢ Learn about motor stalls
+¢ Note: Images in the lesson may show a SPIKE Prime, but the same technique works on
+Robot Inventor
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 2
+--- PAGE 3 ---
+STALL DETECTION
+¢ Often times, you program the motor to
+move a particular amount. However, the
+motor gets stuck before it reaches that
+amount.
+¢ Stall Detection allows your program to
+automatically move on to the next block in
+the stack when a particular motor block is
+stuck (unable to complete its move)
+¢ SPIKE Prime and Robot Inventor have a
+built-in Stall Detection
+¢ By default, Stall Detection is on for your
+blue motor blocks. However, you can turn
+this feature off using the Turn Stall
+Detection Block in the Motor Motors
+Palette (use Extensions to add the block)
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 3
+--- PAGE 4 ---
+NEGATIVE VALUES
+¢ You can enter negative values for
+Negative Power = power or distance
+Backwards
+¢ This will make the robot move
+backwards
+¢ If you negate two values (e.g. power
+and distance or distance and
+backwards direction), the robot will
+Positive Power
+move forward.
+= Forward
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 4
+--- PAGE 5 ---
+ATTACHMENT ARM
+¢ Create a simple attachment arm for
+Droid Bot IV for the Large Motor
+connected to Port D
+Droid Bot IV Configuration
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 5
+--- PAGE 6 ---
+CHALLENGE 1: LEARN ABOUT STALL WITH DROID BOT IV
+¢ Create one program with stall detection turned on and one with stall detection turned off.
+¢ Using Droid Bot IV or similar, program the arm to turn 1000 degrees.
+¢ Hold the arm with your hand to prevent motor from completing 1000 degrees. Hold for a
+couple of seconds.
+¢ Compare what happens in each program. Will the cat meow play in both or only one
+program?
+Cause a stall by
+holding the liftarm
+and preventing it
+from turning. Hold if
+for a second of two
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 6
+--- PAGE 7 ---
+CHALLENGE 1 SOLUTION
+¢ Stall detection “on” allowed the code to move on to the next block even when the arm
+got stuck
+The cat meow sound plays even if you hold the The cat meow sound will not play until you
+arm and prevent it from moving. release the arm and allow the motor to complete
+its move
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 7
+--- PAGE 8 ---
+CHALLENGE 2: PICK UP OBJECT (ADB CHALLENGE)
+¢ Drive forward, pick up a hoop and return to the start
+¢ Make sure to use stall detection in case the motor gets stuck while trying to collect the
+hoop
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 8
+--- PAGE 9 ---
+CHALLENGE 2 SOLUTION
+Turn stall detection on in case it was
+turned off in an earlier program
+Configure your robot as needed. This
+program is configured for the ADB
+robot and large SPIKE Prime tires.
+Move forward up to your object
+Rotate the arm up to pick up the
+hoop
+Move back to starting point
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 9
+--- PAGE 10 ---
+EXTENSIONS
+¢ Think about situations in FIRST LEGO League when stall detection would be helpful
+¢ When might the robot get stuck?
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 10
+--- PAGE 11 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for SPIKE Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2020 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 12/17/2020) 11
+
+========== webfetch-1782241276062-jjc9xe.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+INTRODUCTION TO DISTANCE SENSOR
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to use the Distance Sensor
+¢ Learn how to use the Wait Until Block
+¢ Note: Although images in this lessons may show a SPIKE Prime, the code blocks are the
+same for Robot Inventor
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 2
+--- PAGE 3 ---
+WHAT IS A DISTANCE SENSOR?
+¢ Measures the distance to an object or surface
+using ultrasonic technology
+¢ There are also lights around the ultrasonic
+sensor (4 segments) that can be programmed
+individually (see Lights Lesson)
+¢ The sensor can sense distances from 50-
+2000mm
+¢ There is a fast sensing capability from 50-
+300mm
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 3
+--- PAGE 4 ---
+HOW DO YOU PROGRAM WITH A DISTANCE SENSOR
+¢ The Distance Sensor can measure the distance to an object or surface using ultrasonic
+¢ You can also program the lights around the sensor. This is covered in a different lesson.
+¢ Units can be measured in Percent, Centimeters, or Inches
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 4
+--- PAGE 5 ---
+CHALLENGE: AWAY FROM THE WALL
+¢ You want to find the opening. Use your Distance Sensor (mounted on the
+side of the robot like Droid Bot IV) to locate the gap
+¢ Program your robot to move forward until it is less than 20cm from the
+wall
+¢ You will need to use the Wait For block and the Boolean block of the
+Distance Center
+¢ Pseudocode:
+20cm
+¢ Set the movement motors for your robot (A and E for ADB robot)
+¢ Set the movement speed for your robot
+¢ Start moving forward
+¢ Use the wait for block to detect that it is less than 20cm from the wall
+¢ Stop moving
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 5
+--- PAGE 6 ---
+CHALLENGE 1: SOLUTION
+In previous lessons, you learnt how to configure your robot. The first set of blocks sets
+the movement motors and speed. (See Configuring Your Robot Lesson)
+Note: 50% is the default speed so
+the set movement speed block can
+be omitted in this case. It is
+provided so you can adjust the
+speed as needed.
+Configure robot
+Start moving
+Wait until the distance sensor reads
+less than 20cm
+Stop moving
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 6
+--- PAGE 7 ---
+EXTENSION
+¢ Once you find the wall, move the robot backwards and go
+through the opening
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 7
+--- PAGE 8 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/12/2023) 8
+
+========== webfetch-1782241276665-fkqwiy.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+SQUARING ON LINES
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn how to get your robot to square up (straighten out) when it comes to a line
+¢ Learn how squaring (also known as aligning on a line) can help the robot navigate
+¢ Learn how to improve initial code for aligning by repeating a technique
+¢ Practice creating a useful My Block
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 2
+--- PAGE 3 ---
+REVIEW
+¢ Move Steering lets you control both motors at the same time
+¢ What if you want to move or stop one motor at a time?
+¢ Use the Motor Blocks
+Set Motor Speed
+Run Motor For Duration
+Start Motor
+Stop Motor
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 3
+--- PAGE 4 ---
+WHY ALIGN/SQUARE ON A LINE?
+¢ Aligning on a line helps the robot navigate
+¢ Robots get angled as they travel farther or turn
+(the error accumulates)
+¢ Aligning on a line can straighten out a robot.
+¢ Aligning can tell a robot where it is when it has to
+travel far
+8ft
+¢ Example Goal: Your robot must deliver an object
+only inside a small END area. The distance
+between start and end is 8 feet
+¢ Do you think your robot can travel 8 feet and
+continue to be straight?
+Start
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 4
+--- PAGE 5 ---
+THREE EASY STEPS TO ALIGN
+¢ Challenge: Make the robot straighten out
+(align/square up)
+¢ STEP 1: Start both motors
+¢ STEP 2: Stop one motor when the sensor on
+the corresponding side sees the line
+¢ STEP 3: Stop moving the second motor
+when the sensor on that side sees the line
+¢ Hints: Use a Motor Block, Separate Events
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 5
+--- PAGE 6 ---
+NOTES ON THE SOLUTION
+¢ Our solution uses 2 Color Sensors (connected in ports E and F).
+¢ Our solution assumes that the color sensor on port E is next to the wheel on motor
+port A and color sensor on port F is next to the wheel on motor port B.
+¢ You should adjust the ports as needed
+¢ Your color sensors should NOT be placed right next to each other
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 6
+--- PAGE 7 ---
+BASIC SOLUTION: MOVE UNTIL LINE
+Initiates a second event when
+“message1” is broadcasted
+Sets speed
+Starts motors
+Wait for color sensor
+to detect black
+Stop motor
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 7
+--- PAGE 8 ---
+A NOTE ABOUT EVENTS
+¢ When you have two or more events you do not know when each event will finish.
+¢ If you wanted to move after the align finishes you might try to add a move block at the
+end of one of the events.
+¢ Note: This will not work because the code will play your move block without waiting for the
+other event to finish.
+¢ Solution: You need to synchronize your events. To learn more about synchronization and
+solutions go to the primelessons.org lessons called Introduction to Events and Event
+Synchronization.
+¢ The problem of synchronization can be solved by using Wait Until Blocks and Variables.
+The second event will set a variable to a specific value at its end and the first event will
+wait for that value to be set.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 8
+--- PAGE 9 ---
+IMPROVING YOUR CODE
+¢ What do you notice about the solution we just presented?
+¢ The robot is not always perfectly straight (aligned) at the end of it.
+¢ Both color sensors are on the line, but the robot stops at an angle if you started at a sharp angle
+¢ Challenge Continued: Think about how you can improve this code so that the robot ends
+straighter
+¢ Solution: repeat the align except look for white this time
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 9
+--- PAGE 10 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/20/2023) 10
+
+========== webfetch-1782241277733-ydqkpi.pdf ==========
+--- PAGE 1 ---
+PPRRIIMMEE LLEESSSSOONNSS
+By the Makers of EV3Lessons
+VARIABLES
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+1. Learn about different types of variables
+2. Learn how to read and write to variables
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 2
+--- PAGE 3 ---
+VARIABLES
+¢ What is a variable? Ans. A variable stores a value that you can use later in your program.
+Think of it like a notepad or a box that holds a value for you.
+¢ You can name the variable whatever you want
+¢ You can define the type of variable:
+¢ Variable (Holds a number or text) à Note: there are no Boolean/logic variables
+¢ List (Holds a set of numbers/text … [1,2,3, apple, 55]) – these are covered in the lesson on Lists
+¢ You can either….
+¢ Write – put a value into the variable
+¢ Read – retrieve the last value written to the variable
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 3
+--- PAGE 4 ---
+WHY VARIABLES?
+¢ Variables are an easy way to transfer data across code
+¢ You can also use variables to transfer data into a My Block without an input (eg. A variable
+for wheel size in Move Inches – You probably do not want this to be an input since it
+rarely changes. You may also use the value in other locations and want to change it just in
+one spot.)
+¢ List variables can store multiple data items and make it easy to process all of them. We
+will cover list variables in a separate lesson in the advanced section.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 4
+--- PAGE 5 ---
+CREATING A VARIABLE
+¢ To create a variable, scroll down to the Variables
+section
+¢ Select Make a Variable and Name it.
+¢ In the example below, a variable called “circumference”
+has been made
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 5
+--- PAGE 6 ---
+WRITING TO A VARIABLE
+In the example below, Circumference is
+¢ Once you have created the variable,
+set to the circumference of the EV3
+it will appear in the menu bar.
+Educator robot wheel in centimeters.
+Circumference = Pi X Wheel Diameter
+Circumference = 3.14 X 5.6
+This can be calculated using a Math
+Block
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 6
+--- PAGE 7 ---
+READING A VARIABLE
+¢ The variable can now be used in
+any block with an oval shape
+operator where you would
+normally type in a value
+¢ In the example on the right, the
+circumference is used to move
+the robot forward 20
+centimeters (20
+CM/Centimeters in a
+Circumference)
+¢ For example, if the
+circumference was 10CM, the
+robot would have to move 2
+rotations to move 20CM.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 7
+--- PAGE 8 ---
+PUTTING IT ALL TOGETHER
+¢ In this example, the program moves 20CM
+¢ First set the variable “circumference” before using it in the program
+¢ Use the variable in the movement block
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 8
+--- PAGE 9 ---
+CHANGING VARIABLES
+In the example below, counter is
+¢ Once you have created the variable,
+initialized to 1. The change by 2 will
+it will appear in the menu bar.
+add 2 to the counter.
+The display block will show a 3 on the
+screen since 1 + 2 = 3
+Note that you can change by a
+negative number as well – this will
+subtract from the variable.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 9
+--- PAGE 10 ---
+CHALLENGES
+¢ Challenge 1:
+Challenge 2
+¢ Can you make a program that displays the number of times
+that you have pressed the left button?
+FINISH
+¢ Challenge 2:
+¢ Can you write a program that counts the number of black
+lines you have crossed?
+START
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 10
+--- PAGE 11 ---
+SOLUTION: COUNT CLICKS
+Initialize the Counter variable to 0
+Every time the Left button is pressed,
+increase the Counter variable by one
+Wait until the button is released otherwise it
+will go through the loop multiple times each
+time you press the button
+Write that Counter Variable to the screen to display
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 11
+--- PAGE 12 ---
+SOLUTION: COUNT THE LINES
+Initialize the Counter variable to 0
+Set movement motors
+Start moving the robot
+Every time a black line is seen, increase the
+Counter variable by one
+Wait until the sensor sees white, otherwise you will count the
+same black line multiple times.
+Write that Counter Variable to the screen to display
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 12
+--- PAGE 13 ---
+NON-NUMERIC VARIABLES
+¢ Variables can also store text
+¢ In the example on the left, we use the
+“Error Message” variable to store text
+that describes what went wrong
+¢ The program lets the user know if the
+robot travelled too far or too little if
+the goal was to move 500 degrees.
+¢ Note: 1sec at 50 % speed should move
+close to 500 degrees with Droid Bot
+IV
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 13
+--- PAGE 14 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 6/8/2023) 14
+
+========== webfetch-1782241278083-hesmck.pdf ==========
+--- PAGE 1 ---
+PRIME LESSONS
+By the Makers of EV3Lessons
+CONFIGURING ROBOT MOVEMENT
+BY SANJAY AND ARVIND SESHAN
+This lesson uses SPIKE 3 software
+--- PAGE 2 ---
+LESSON OBJECTIVES
+¢ Learn to configure robot movement on a SPIKE Prime or Robot Inventor robot
+¢ Note: Although images in this lesson show a SPIKE Prime, the code blocks are the same for
+Robot Inventor
+¢ Learn how to add you first programming blocks to the programming canvas
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 2
+--- PAGE 3 ---
+WHY CONFIGURE YOUR CODE?
+¢ Every robot is different
+¢ Before you can program to move or turn, you need to first set how you have configured
+your robot:
+¢ What ports are the drive motors connected to?
+¢ What type of wheels are you using?
+¢ What fast do you want to move?
+¢ Do you want to stop immediately at the end of a move?
+¢ This information needs to be in every program you write
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 3
+--- PAGE 4 ---
+WHAT IS CONNECTED TO EACH PORT?
+Droid Bot IV
+ADB
+Droid Bot IV Configuration
+ADB Default settings
+Drive
+Drive
+Motor
+Motor
+Drive
+Drive
+Motor
+Motor
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 4
+--- PAGE 5 ---
+CONFIGURING MOVEMENT BLOCKS
+¢ Before using movement blocks, you must configure the robot
+A
+Left
+first.
+¢ There are three blocks for this purpose:
+Right E
+Determines which motors are connected to the left
+& right wheels (change the settings for your robot).
+Whenever blocks have 2 inputs for wheels – the first
+one is for the left wheel and second is for right.
+Sets the “default” speed for move blocks you may
+use later in the program
+Determines what the robot does at the end of a
+move block (brake, hold position, or float). To access
+this block you will need to add “More Movement
+Blocks” from block extensions
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 5
+--- PAGE 6 ---
+STOP MODES: BRAKE VS. HOLD VS. FLOAT
+¢ Break – after move, bring motors to a hard stop
+¢ Hold position – after move, bring motor to a hard stop and use motor power to counter
+any further movement until the motor is used again. You will not be able to move the
+motor by hand.
+¢ Float – after move, allow motors to move due to momentum
+¢ In general, we will use hold or brake in most of our programs.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 6
+--- PAGE 7 ---
+HOW TO ADD A PROGRAMMING BLOCK
+STEP 1: Click and hold
+Set Speed block and drag
+to programming area
+STEP 2: Drop next to the Start Block
+(green arrow) (See animation)
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 7
+--- PAGE 8 ---
+WHEEL SIZE AND MOVEMENT CONFIGURATION
+¢ The default option for the move block is to
+move for a specified distance in rotations
+¢ We recommend specifying the distance in cm
+instead
+¢ However, prior to using this mode, you have to
+tell the program the number of cm per rotation
+moved
+¢ You will need to calculate this value as it
+depends on what wheel you use. The next two
+slides explain different ways to calculate this
+value.
+¢ Note that you can use inches instead of
+centimeters if you prefer
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 8
+--- PAGE 9 ---
+HOW MANY CM DOES THE ROBOT MOVE IN 1 ROTATION?
+(METHOD 1)
+1. Look up the wheel size in mm printed on your tire
+Helpful chart with common LEGO
+wheels and their diameters.
+and divide by 10 to convert to cm (because
+1cm=10mm) http://wheels.sariel.pl/
+2. Multiply the answer in step 1 by π (3.14) to compute
+circumference
+3. Use the value to set the motor rotation block
+¢ Example calculation using the standard small SPIKE
+Prime wheels (used in Droid Bot IV):
+1. Small SPIKE Prime Wheels = 5.6cm in diameter
+2. 5.6cm × π = 17.5cm per rotation
+¢ Example calculation using the standard large SPIKE
+Prime set wheels (used in ADB):
+1. Large SPIKE Prime Wheels = 8.8 cm in diameter
+2. 8.8 cm × π = 27.6 cm per rotation
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 9
+--- PAGE 10 ---
+HOW MANY CM DOES THE ROBOT MOVE IN 1 ROTATION?
+(METHOD 2)
+¢ Use the Dashboard to view sensor data to find the Motor Degrees value
+1. Put your ruler next to your wheel/robot at 0 centimeters (whatever part of the robot you
+use to align with 0, you should use to use to measure distance in step 2)
+2. Roll your robot forward until the motor encoder reading (in the SPIKE software) reaches 1
+rotation, or 360 degrees. Once you learn to program movement, you can program the robot
+to move 1 rotation forward.
+3. Read the number of CM the robot moved along the ruler
+4. Use the values to configure your robot’s movement
+A
+E
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 10
+--- PAGE 11 ---
+ACCELERATION
+¢ You can also choose to set how fast the motors accelerate and decelerate when
+starting/stopping
+¢ The default is medium, but you can change it to slow or fast
+¢ Additionally, variables can be used to fine tune both the acceleration and deceleration of
+the motor individually with values 1-10000
+¢ More on acceleration can be found in the Acceleration Lesson in the Advanced
+Movement Unit
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 11
+--- PAGE 12 ---
+PUTTING IT TOGETHER
+¢ For Droid Bot IV, smaller wheels are used. One rotation only moves 17.5cm. The default
+movement speed is, therefore, also set higher.
+¢ For ADB, the larger wheels are used. One rotation moves 27.6cm. We set the default
+movement speed lower for additional control.
+Droid Bot IV ADB
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 12
+--- PAGE 13 ---
+CREDITS
+¢ This lesson was created by Sanjay Seshan and Arvind Seshan for Prime Lessons
+¢ More lessons are available at www.primelessons.org
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License.
+Copyright © 2023 Prime Lessons (primelessons.org) CC-BY-NC-SA. (Last edit: 5/11/2023) 13
