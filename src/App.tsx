@@ -785,6 +785,25 @@ export default function App() {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((_event, session) => {
       setSession(session);
+      
+      if (_event === "SIGNED_OUT") {
+        setXp(0);
+        setStreak(0);
+        setInventory([]);
+        setAppAvatarUrl("");
+        setCompletedNodes([]);
+        setLastCompletedDate(null);
+        setDailyGoalXp(50);
+        
+        localStorage.removeItem("mechane_xp");
+        localStorage.removeItem("mechane_streak");
+        localStorage.removeItem("mechane_inventory");
+        localStorage.removeItem("mechane_completed_nodes");
+        localStorage.removeItem("mechane_last_completed_date");
+        localStorage.removeItem("mechane_public_profile");
+        localStorage.removeItem("mechane_share_analytics");
+      }
+
       if (session) {
         setView("dashboard");
       } else if (!isRedirect) {
@@ -862,6 +881,8 @@ export default function App() {
         setInventory(pfInventory);
         if (pfLastCompleted) {
           setLastCompletedDate(pfLastCompleted);
+        } else {
+          setLastCompletedDate(null);
         }
         
         const savedAvatarUrl = localStorage.getItem(`mechane_avatar_${session.user.id}`) || '';
@@ -869,6 +890,8 @@ export default function App() {
           setAppAvatarUrl(pfAvatarUrl);
         } else if (savedAvatarUrl) {
           setAppAvatarUrl(savedAvatarUrl);
+        } else {
+          setAppAvatarUrl("");
         }
         
         try {
@@ -891,6 +914,16 @@ export default function App() {
           checkStreakDecay(pfStreak, pfInventory, finalLastCompletedVal, pfXp);
           hasCheckedStreakUser.current = true;
         }
+      } else {
+        setXp(0);
+        setStreak(0);
+        setInventory([]);
+        setLastCompletedDate(null);
+        setAppAvatarUrl("");
+        localStorage.removeItem("mechane_xp");
+        localStorage.removeItem("mechane_streak");
+        localStorage.removeItem("mechane_inventory");
+        localStorage.removeItem("mechane_last_completed_date");
       }
     };
     fetchProfile();
@@ -1073,6 +1106,23 @@ export default function App() {
     if (supabase) {
       await supabase.auth.signOut();
     }
+    
+    setXp(0);
+    setStreak(0);
+    setInventory([]);
+    setAppAvatarUrl("");
+    setCompletedNodes([]);
+    setLastCompletedDate(null);
+    setDailyGoalXp(50);
+    
+    localStorage.removeItem("mechane_xp");
+    localStorage.removeItem("mechane_streak");
+    localStorage.removeItem("mechane_inventory");
+    localStorage.removeItem("mechane_completed_nodes");
+    localStorage.removeItem("mechane_last_completed_date");
+    localStorage.removeItem("mechane_public_profile");
+    localStorage.removeItem("mechane_share_analytics");
+    
     setView("landing");
   };
 
@@ -1100,6 +1150,15 @@ export default function App() {
     if (supabase) {
       await supabase.auth.signOut();
     }
+    
+    setXp(0);
+    setStreak(0);
+    setInventory([]);
+    setAppAvatarUrl("");
+    setCompletedNodes([]);
+    setLastCompletedDate(null);
+    setDailyGoalXp(50);
+
     setView("landing");
   };
 
@@ -1542,6 +1601,9 @@ export default function App() {
         </div>
       );
     }
+    if (currentTab === "codebits") {
+      return <CodeBits activeTheme={activeTheme} session={session} />;
+    }
     if (currentTab === "store") {
       const STORE_ITEMS = [
         {
@@ -1553,10 +1615,6 @@ export default function App() {
         { id: "freeze", name: "Streak Freeze", price: 200, icon: Zap },
         { id: "frame-gold", name: "Gold Frame", price: 1000, icon: Crown },
       ];
-
-    if (currentTab === "codebits") {
-      return <CodeBits activeTheme={activeTheme} session={session} />;
-    }
 
       return (
         <div className="flex-1 flex flex-col items-center justify-start bg-[#0F172A] pt-4 pb-28 md:py-12 overflow-y-auto w-full">

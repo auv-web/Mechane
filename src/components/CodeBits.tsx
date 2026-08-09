@@ -77,17 +77,33 @@ export function CodeBits({ activeTheme, session, onUpload }: any) {
   const [commentText, setCommentText] = useState("");
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem("mechane_code_bits");
-      if (saved) {
-        setSnippets(JSON.parse(saved));
-      } else {
+    const fetchSnippets = async () => {
+      try {
+        const { data: snippetsData, error: snippetsError } = await supabase
+          .from('code_bits')
+          .select('*')
+          .order('created_at', { ascending: false });
+
+        if (snippetsData && !snippetsError) {
+          const formatted = snippetsData.map(s => ({
+            id: s.id,
+            title: s.title,
+            language: s.language,
+            code: s.code,
+            author: s.author_name,
+            likes: 0,
+            comments: [],
+            date: new Date(s.created_at).toLocaleDateString()
+          }));
+          setSnippets(formatted.length > 0 ? formatted : INITIAL_SNIPPETS);
+        } else {
+          setSnippets(INITIAL_SNIPPETS);
+        }
+      } catch (e) {
         setSnippets(INITIAL_SNIPPETS);
-        localStorage.setItem("mechane_code_bits", JSON.stringify(INITIAL_SNIPPETS));
       }
-    } catch (e) {
-      setSnippets(INITIAL_SNIPPETS);
-    }
+    };
+    fetchSnippets();
   }, []);
 
   useEffect(() => {
@@ -124,16 +140,19 @@ export function CodeBits({ activeTheme, session, onUpload }: any) {
 
   const saveSnippets = (newSnippets: CodeSnippet[]) => {
     setSnippets(newSnippets);
-    try {
-      localStorage.setItem("mechane_code_bits", JSON.stringify(newSnippets));
-    } catch (e) {}
   };
 
-  const handlePublish = () => {
-    if (!composeTitle || !composeCode) return;
-    const userName = session?.user?.email?.split('@')[0] || "Guest";
+  const handlePublish = async () => {
+    if (!composeTitle || !composeCode || !session?.user) {
+      if (!session?.user) alert("Please log in to publish a code bit.");
+      return;
+    }
+    const userName = session.user.email?.split('@')[0] || "Guest";
+    
+    // Optimistic UI update
+    const tempId = Date.now().toString();
     const newSnippet: CodeSnippet = {
-      id: Date.now().toString(),
+      id: tempId,
       title: composeTitle,
       language: composeLang,
       code: composeCode,
@@ -142,10 +161,35 @@ export function CodeBits({ activeTheme, session, onUpload }: any) {
       comments: [],
       date: "Just now"
     };
-    saveSnippets([newSnippet, ...snippets]);
+    setSnippets([newSnippet, ...snippets]);
     setIsComposing(false);
     setComposeTitle("");
     setComposeCode("");
+
+    try {
+      const { data, error } = await supabase
+        .from('code_bits')
+        .insert({
+          title: newSnippet.title,
+          language: newSnippet.language,
+          code: newSnippet.code,
+          author_id: session.user.id,
+          author_name: userName
+        })
+        .select()
+        .single();
+        
+      if (data && !error) {
+        // Update the optimistic snippet with real ID
+        setSnippets(prev => prev.map(s => s.id === tempId ? { ...s, id: data.id } : s));
+      } else {
+        throw error;
+      }
+    } catch (e) {
+      console.error("Failed to publish snippet:", e);
+      // Revert optimistic update
+      setSnippets(prev => prev.filter(s => s.id !== tempId));
+    }
   };
 
   const toggleLike = async (id: string) => {

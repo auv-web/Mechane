@@ -7,8 +7,17 @@ create table if not exists public.code_bit_likes (
   created_at timestamp with time zone default now()
 );
 
--- Ensure a user can only like a code bit once
-alter table public.code_bit_likes add constraint unique_code_bit_user unique (code_bit_id, user_id);
+-- Safely add the unique constraint if it doesn't already exist
+DO $$
+BEGIN
+    IF NOT EXISTS (
+        SELECT 1 
+        FROM pg_constraint 
+        WHERE conname = 'unique_code_bit_user'
+    ) THEN
+        ALTER TABLE public.code_bit_likes ADD CONSTRAINT unique_code_bit_user UNIQUE (code_bit_id, user_id);
+    END IF;
+END $$;
 
 alter table public.code_bit_likes enable row level security;
 
